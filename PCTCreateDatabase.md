@@ -33,6 +33,10 @@ Creates Progress database.
 |auditing      |Enable auditing for this database. |False|
 |auditArea     |Audit tables area name|None|
 |auditIndexArea|Audit indexes area name|None|
+|cdc           |Enable CDC for this database. |False|
+|cdcArea       |CDC tables area name|None|
+|cdcIndexArea  |CDC indexes area name|None|
+|tablePartitioning|Enable table partitioning for this database. |False|
 
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
