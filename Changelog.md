@@ -1,5 +1,17 @@
 # Changelog
 
+## Version #224 (November 21st, 2022)
+  * Handle @Deprecated annotations in JsonDocumentation
+  * TablePartitioning and CDC attributes in PCTCreateDatabase
+
+## Version #223 (October 12th, 2022)
+  * Fix PCTCompile `require*` attributes under OE 11.7.10 and above
+  * Compile hierarchy when parent class include file is modified (#455)
+  * Handle same charsets in multi-threaded and single-threaded builds (#489)
+  * Don't overwrite source code with preprocessed (#489)
+  * Minor JsonDocumentation fixes + upgrade rcode-reader dependency to 2.17
+  * Internal: unit tests now executed on Docker images (11.7, 12.2 and 12.6, Windows and Linux)
+
 ## Version #222 (July 27th, 2022)
   * Support for tracing and trace-filter attributes in Profiler
   * Fix PLReader corner case issue when reading TOC
