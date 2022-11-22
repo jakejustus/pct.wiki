@@ -22,3 +22,10 @@ Make sure to separate the parts of the parameter description by whitespaces caus
 If you wish to provide documentation for return value of a method (not VOID) then you can use the `@return` describer to provide a return description.
 
 There is no parameter name for the return value so you just add a description to the marker separated with a whitespace
+
+## Deprecated annotation
+
+Classes, interfaces, methods and properties can use the `@Deprecated` annotation to flag the object as deprecated. Those annotations are read and rendered in the VSCode extension as well as in CABL (OpenEdge plugin for SonarQube).
+Those attributes can be defined in the annotation:
+  * `since`: version number since deprecation of the object
+	* `message`: additional information
