@@ -27,5 +27,5 @@ There is no parameter name for the return value so you just add a description to
 
 Classes, interfaces, methods and properties can use the `@Deprecated` annotation to flag the object as deprecated. Those annotations are read and rendered in the VSCode extension as well as in CABL (OpenEdge plugin for SonarQube).
 Those attributes can be defined in the annotation:
-  * `since`: version number since deprecation of the object
-	* `message`: additional information
+* `since`: version number since deprecation of the object
+* `message`: additional information
