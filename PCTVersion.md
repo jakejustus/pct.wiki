@@ -1,6 +1,6 @@
 ## Description
 
-Displays PCT version being used.
+Display PCT version.
 
 ## XML namespace
 
@@ -8,7 +8,9 @@ Displays PCT version being used.
 
 ## Parameters
 
-None
+| **Attribute**| **Description**| **Default value**|
+|:-------------|:---------------|:--------:|
+|property  |The name of the property to set|None |
 
 ## Parameters as nested elements
 
@@ -22,4 +24,13 @@ None
 Will display :
 ```
 [PCTVersion] PCT Version : pct-221-master-6a069eab179c9bf5f2e5b40ee81b444641c394d1
+```
+
+```xml
+<PCTVersion property="pct.version" />
+<echo message="PCT version number is *** ${pct.version} ***" />
+```
+Will display :
+```
+[echo] PCT version number is *** pct-221-master-6a069eab179c9bf5f2e5b40ee81b444641c394d1 ***
 ```
