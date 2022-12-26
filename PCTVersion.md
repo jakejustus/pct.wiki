@@ -18,6 +18,8 @@ None
 
 ## Examples
 
+### Example 1
+
 ```xml
 <PCTVersion />
 ```
@@ -25,6 +27,8 @@ Will display :
 ```
 [PCTVersion] PCT Version : pct-221-master-6a069eab179c9bf5f2e5b40ee81b444641c394d1
 ```
+
+### Example 2
 
 ```xml
 <PCTVersion property="pct.version" />
