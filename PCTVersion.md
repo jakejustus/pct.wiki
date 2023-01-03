@@ -38,3 +38,7 @@ Will display :
 ```
 [echo] PCT version number is *** pct-221-master-6a069eab179c9bf5f2e5b40ee81b444641c394d1 ***
 ```
+
+## Notes
+
+[This ticket](https://github.com/Riverside-Software/pct/issues/499) explains how to check the PCT version number from an Ant script.
