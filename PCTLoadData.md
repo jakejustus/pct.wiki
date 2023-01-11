@@ -1,6 +1,6 @@
 ## Description
 
-Load tables data from plain .d files
+Load data from plain .d files.
 
 ## XML namespace
 
@@ -28,6 +28,10 @@ PCTLoadData inherits attributes from [[PCT]] and [[PCTRun]].
 ### Table
 
 Loads a specific table. If no Table nodes are used, then PCTLoadData tries to load every table in dictionary.
+
+## Data Dictionary Procedure
+
+Data load is executed using the Data Dictionary procedures, meaning that triggers are disabled during load.
 
 ## Callback class
 
