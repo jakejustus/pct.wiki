@@ -1,6 +1,6 @@
 ## Description
 
-Load data from plain .d files.
+Load data from `.d` files.
 
 ## XML namespace
 
