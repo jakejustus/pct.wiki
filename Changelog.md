@@ -1,5 +1,16 @@
 # Changelog
 
+## Version #225 ()
+  * Support for `<Option>` in DbConnection type
+  * TDE support in PCTCreateDatabase
+  * Log propath and db connection in PCTCompileExt (#500)
+  * TDE support in DbConnection
+
+Internal changes
+  * Use rcode-reader from CABL
+  * Standalone prolib utility moved to Riverside-Software/prolib-cli
+  * Standalone rcode utility moved to Riverside-Software/rcode-cli
+
 ## Version #224 (November 21st, 2022)
   * Handle @Deprecated annotations in JsonDocumentation
   * TablePartitioning and CDC attributes in PCTCreateDatabase
