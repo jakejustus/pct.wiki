@@ -1,6 +1,6 @@
 # Changelog
 
-## Version #225 ()
+## Version #225 (February 1st, 2023)
   * Support for `<Option>` in DbConnection type
   * TDE support in PCTCreateDatabase
   * Log propath and db connection in PCTCompileExt (#500)
