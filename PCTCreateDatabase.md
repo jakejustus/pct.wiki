@@ -1,6 +1,6 @@
 ## Description
 
-Creates Progress database.
+Create Progress database.
 
 ## XML namespace
 
