@@ -1,5 +1,6 @@
 ## Description
-Creates a sports2000 database
+
+Create a sports2000 database
 
 ## XML namespace
 `<pct:sports2000 />`
