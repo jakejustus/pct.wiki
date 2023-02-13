@@ -1,6 +1,6 @@
 ## Description
 
-Executes a Progress procedure.
+Execute a Progress procedure.
 
 This task generates a temporary Progress procedure on the fly which sets the propath and declares database aliases according to specified parameters, and then runs the specified procedure.
 
