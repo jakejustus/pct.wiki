@@ -1,6 +1,6 @@
 ## Description
 
-Converts Webspeed HTML files to .w
+Convert Webspeed HTML files to .w
 
 ## XML namespace
 
