@@ -1,6 +1,6 @@
 ## Description
 
-Generates HTML documentation from output of [[ClassDocumentation]] task. A small example of generated documentation is available [here](http://riverside-software.fr/pct/documentation/index.html), a larger one [there](http://help.consultingwerkcloud.com/smartcomponent_library/release/).
+Generate HTML documentation from output of [[ClassDocumentation]] task. A small example of generated documentation is available [here](http://riverside-software.fr/pct/documentation/index.html), a larger one [there](http://help.consultingwerkcloud.com/smartcomponent_library/release/).
 
 Documentation on the overall process can be found [here](http://riverside-software.fr/files/SmartDox_PUG_Challenge.pdf).
 
