@@ -1,6 +1,6 @@
 ## Description
 
-This task encrypts procedures and include files using the Progress xcode utility.
+Encrypt files using the Progress xcode utility.
 
 ## XML Namespace
 
