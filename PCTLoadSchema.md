@@ -1,6 +1,6 @@
 ## Description
 
-Loads database schema.
+Load database schema.
 
 ## XML namespace
 
