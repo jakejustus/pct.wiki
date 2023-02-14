@@ -1,6 +1,6 @@
 ## Description
 
-Exports OpenEdge Mobile or REST applications.
+Export OpenEdge Mobile or REST applications.
 
 ⚠️ This task can't be used with OpenEdge 12.0 and above ; the following code should be used (tested with 12.2.2):
 ```xml
