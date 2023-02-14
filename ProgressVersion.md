@@ -1,6 +1,6 @@
 ## Description
 
-Stores the Progress version in properties.
+Store Progress version in property.
 
 ## XML namespace
 
