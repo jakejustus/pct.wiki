@@ -1,6 +1,6 @@
 ## Description
 
-Generates JSON documentation from OpenEdge classes. Comments have to be written using a [specific syntax](StandardCommentBlock) to be parsed correctly. This task also requires access to rcode.
+Generate JSON documentation from OpenEdge classes. Comments have to be written using a [specific syntax](StandardCommentBlock) to be parsed correctly. This task also requires access to rcode.
 
 ## XML namespace
 
