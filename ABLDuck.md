@@ -1,6 +1,6 @@
 ## Description
 
-Generates documentation from OpenEdge classes (currently, plans to support procedures). ABLDuck is based of the JSDuck documentation tool for JavaScript.
+Generate documentation from OpenEdge classes (currently, plans to support procedures). ABLDuck is based of the JSDuck documentation tool for JavaScript.
 
 ### Features
 * JavaDoc style comments
