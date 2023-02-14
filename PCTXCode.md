@@ -1,6 +1,6 @@
 ## Description
 
-Encrypt files using the Progress xcode utility.
+Encrypt files using the Progress `xcode` utility.
 
 ## XML Namespace
 
