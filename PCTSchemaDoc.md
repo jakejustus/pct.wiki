@@ -1,6 +1,6 @@
 ## Description
 
-Creates XML documentation from database. This XML file is meant to be transformed using a XSL stylesheet, like [this one](https://raw.githubusercontent.com/Riverside-Software/pct/master/SchemaDoc.xsl). See examples below for a complete process. You can find an sample for sports2000 database [here](http://riverside-software.fr/doc/sports2000/index.html).
+Create XML documentation from database. This XML file is meant to be transformed using a XSL stylesheet, like [this one](https://raw.githubusercontent.com/Riverside-Software/pct/master/SchemaDoc.xsl). See examples below for a complete process. You can find an sample for sports2000 database [here](http://riverside-software.fr/doc/sports2000/index.html).
 
 ## XML namespace
 
