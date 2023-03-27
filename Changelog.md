@@ -1,5 +1,10 @@
 # Changelog
 
+## Version #226 (March 27th, 2023)
+  * Ignore iniFile attribute on Linux (#502)
+  * Fix multithreaded PCTCompile error (#504)
+  * Minor enhancements to DynamicRun task
+
 ## Version #225 (February 1st, 2023)
   * Support for `<Option>` in DbConnection type
   * TDE support in PCTCreateDatabase
