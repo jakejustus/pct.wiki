@@ -42,8 +42,7 @@ As of build #165, it is possible to define database connection references. When 
 ## Examples
 ```xml
 <PCTRun ...>
-  <PCTConnection dbName="foo" logicalName="bar" paramFile="conf/param.pf"/>
-  <!-- DBConnection type is identical to PCTConnection -->
+  <DBConnection dbName="foo" logicalName="bar" paramFile="conf/param.pf"/>
   <DBConnection dbName="db2" dbDir="." />
 </PCTRun>
 ```

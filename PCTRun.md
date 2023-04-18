@@ -67,7 +67,7 @@ Those parameters are mapped to OpenEdge parameters, so they don't **directly** r
 
 ## Parameters as nested elements
 
-### [DBConnection](PCTConnection.md) (or [PCTConnection](PCTConnection.md))
+### [[DBConnection]] (or [PCTConnection](DBConnection.md))
 
 Adds a database connection on startup
 

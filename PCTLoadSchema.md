@@ -39,14 +39,14 @@ Class has to implement [`OpenEdge.DataAdmin.Binding.IDataDefinitionLoader`](http
 
 ```xml
 <PCTLoadSchema srcFile="schema.df" dlcHome="${DLC}">
-  <PCTConnection dbName="test" singleUser="true" />
+  <DBConnection dbName="test" singleUser="true" />
 </PCTLoadSchema>
 ```
 Connects in single-user mode to test.db and loads schema from schema.df
 
 ```xml
 <PCTLoadSchema dlcHome="${DLC}">
-  <PCTConnection dbName="test" singleUser="true" />
+  <DBConnection dbName="test" singleUser="true" />
   <fileset dir="schema" includes="*.df" />
 </PCTLoadSchema>
 ```

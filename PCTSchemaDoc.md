@@ -15,7 +15,7 @@ Create XML documentation from database. This XML file is meant to be transformed
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
-PCTSchemaDoc inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md). However, PCTSchemaDoc must have one and only one [PCTConnection](PCTConnection.md).
+PCTSchemaDoc inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md). However, PCTSchemaDoc must have one and only one [[DBConnection]].
 
 ## Parameters as nested elements
 
@@ -25,7 +25,7 @@ None
 
 ```xml
 <PCTSchemaDoc file="doc/db.xml">
-  <PCTConnection dbName="MyDB" dbDir="base"/>
+  <DBConnection dbName="MyDB" dbDir="base"/>
 </PCTSchemaDoc>
 <xslt in="doc/db.xml" style="doc/SchemaDoc.xsl" out="doc/output.txt">
   <param name="outputdir" expression="doc/MyDB"/>

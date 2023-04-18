@@ -134,7 +134,7 @@ Here is the target to compile the standard ADM2 :
         <include name="adm2/**/*.w" />
         <exclude name="adm2/template/**" />
       </fileset>
-      <PCTConnection dbName="temp-db" dbDir="base/temp-db" singleUser="${singleUser}" />
+      <DBConnection dbName="temp-db" dbDir="base/temp-db" singleUser="${singleUser}" />
       <propath>
         <pathelement location="ade" />
         <pathelement location="ade/src" />
@@ -162,7 +162,7 @@ And the target to compile your customized version of ADM2 :
         <include name="adm2/**/*.w" />
         <exclude name="adm2/template/**" />
       </fileset>
-      <PCTConnection dbName="temp-db" dbDir="base/temp-db" singleUser="${singleUser}" />
+      <DBConnection dbName="temp-db" dbDir="base/temp-db" singleUser="${singleUser}" />
       <propath>
         <pathelement location="ade-custom" />
         <pathelement location="ade" />

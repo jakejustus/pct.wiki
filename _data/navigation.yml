@@ -72,8 +72,8 @@
     link: /AssemblyCatalog/
 - name: Types
   dropdown:
-  - name: PCTConnection
-    link: /PCTConnection/
+  - name: DBConnection
+    link: /DBConnection/
   - name: DBConnectionSet
     link: /DBConnectionSet/
   - name: PCTAlias

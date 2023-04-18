@@ -35,7 +35,7 @@
    * [[RestGen]]
    * [[AssemblyCatalog]]
  * **Types**
-   * [[PCTConnection]]
+   * [[DBConnection]]
    * [[DBConnectionSet]]
    * [[PCTAlias]]
    * [[RCodeSelector]]

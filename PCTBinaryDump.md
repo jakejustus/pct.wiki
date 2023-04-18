@@ -19,7 +19,7 @@ PCTBinaryDump inherits attributes from [[PCT]].
 
 ## Parameters as nested elements
 
-### [[PCTConnection]]
+### [[DBConnection]]
 
 One and only one connection should be used with this task.
 
@@ -31,14 +31,14 @@ Comma-separated list of patterns of tables that must be included/excluded ; all 
 
 ```xml
 <PCTBinaryDump dest="outputDir">
-  <PCTConnection dbName="foo" dbDir="base" singleUser="true" />
+  <DBConnection dbName="foo" dbDir="base" singleUser="true" />
 </PCTBinaryDump>
 ```
 Dump every table in foo database.
 
 ```xml
 <PCTBinaryDump dest="outputDir">
-  <PCTConnection dbName="foo" dbDir="base" singleUser="true" />
+  <DBConnection dbName="foo" dbDir="base" singleUser="true" />
   <exclude name="b*" />
   <include name="ba*" />
 </PCTBinaryDump>

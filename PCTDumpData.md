@@ -17,7 +17,7 @@ Dump database table rows to a directory
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
-PCTDumpData inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md). However, PCTDumpData must have one and only one [PCTConnection](PCTConnection.md).
+PCTDumpData inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md). However, PCTDumpData must have one and only one [[DBConnection]].
 
 ## Parameters as nested elements
 
@@ -27,14 +27,14 @@ None
 
 ```xml
 <PCTDumpData destDir="datas" dlcHome="${env.DLC}">
-  <PCTConnection dbName="test" singleUser="true" />
+  <DBConnection dbName="test" singleUser="true" />
 </PCTDumpData>
 ```
 Connects in single-user mode to test.db and dumps each table's data into datas directory
 
 ```xml
 <PCTDumpData destDir="datas" tables="Tab1,Tab2" dlcHome="${env.DLC}">
-  <PCTConnection dbName="test" singleUser="true" />
+  <DBConnection dbName="test" singleUser="true" />
 </PCTDumpData>
 ```
 Same as previous, but dumps only Tab1 and Tab2

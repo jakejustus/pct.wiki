@@ -17,7 +17,7 @@ There is no dedicated task to load sequences, but you can use PCTRun for that An
 
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
-PCTDumpSequences inherits attributes from [[PCT]] and [[PCTRun]]. However, PCTDumpSequences must have one and only one [[PCTConnection]].
+PCTDumpSequences inherits attributes from [[PCT]] and [[PCTRun]]. However, PCTDumpSequences must have one and only one [[DBConnection]].
 
 ## Parameters as nested elements
 
@@ -27,7 +27,7 @@ None
 
 ```xml
 <PCTDumpSequences destDir="datas" dlcHome="${env.DLC}">
-  <PCTConnection dbName="test" singleUser="true" />
+  <DBConnection dbName="test" singleUser="true" />
 </PCTDumpSequences>
 ```
 Connects in single-user mode to test.db and dumps sequences current value into datas directory

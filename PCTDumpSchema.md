@@ -15,7 +15,7 @@ Dump database schema to file.
 
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
-PCTDumpSchema inherits attributes from [[PCT]] and [[PCTRun]]. However, PCTDumpSchema must have one and only one [[PCTConnection]].
+PCTDumpSchema inherits attributes from [[PCT]] and [[PCTRun]]. However, PCTDumpSchema must have one and only one [[DBConnection]].
 
 ## Parameters as nested elements
 
@@ -26,7 +26,7 @@ Dumps a specific table. Merged with the `tables` attribute.
 ## Examples
 ```xml
 <PCTDumpSchema destFile="schema.df" dlcHome="${DLC}">
-  <PCTConnection dbName="test" singleUser="true" />
+  <DBConnection dbName="test" singleUser="true" />
 </PCTDumpSchema>
 ```
 Connects in single-user mode to test.db and dumps schema to schema.df

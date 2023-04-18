@@ -24,11 +24,11 @@ PCTIncrementalDump inherits attributes from [[PCT]] and [[PCTRun]].
 
 PCTIncrementalDump previously accepted PCTConnection nodes with specific aliases, but they are  now deprecated. Use sourceDb and targetDb nodes instead.
 
-### [SourceDb](PCTConnection)
+### [SourceDb](DBConnection)
 
 Database to migrate from
 
-### [TargetDb](PCTConnection)
+### [TargetDb](DBConnection)
 
 Database to migrate to
 
