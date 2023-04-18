@@ -18,7 +18,7 @@ ProUnit inherits attributes from [PCTRun](PCTRun.md).
 ## Parameters as nested elements
 
 ## Examples
-```
+```xml
 <ProUnit project="prounit.xml" result="resultProU.xml" dlcHome="${DLC}" template="default">
   <propath>
     <pathelement path="src" />
@@ -28,7 +28,7 @@ ProUnit inherits attributes from [PCTRun](PCTRun.md).
 ```
 Run tests from the file 'prounit.xml' and throw results in 'resultProU.xml'. The default template generates XML files (non JUnit compliant).
 The project file can be generated from the GUI (see Prounit documentation) or created by hand :
-```
+```xml
 <?xml version="1.0" ?>
 <ProUnitTestSuite>
   <plugins />

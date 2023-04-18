@@ -3,11 +3,11 @@
 ## Description
 
 `<OEFileSet>` is a special form of a `<fileset>` which can be used to compile specific modules inside a source directory. It's a shortcut notation for the following syntax :
-```
+```xml
 <fileset dir="src" includes="foo/**/*.p,foo/**/*.w,foo/**.cls" />
 ```
 Which can be replaced by :
-```
+```xml
 <OEFileSet baseDir="src" modules="foo" />
 ```
 
@@ -25,7 +25,7 @@ Modules can be declared as nested elements. Modules have a single attribute name
 
 ## Examples
 
-```
+```xml
 <!-- Don't forget to declare types -->
 <typedef resource="types.properties" />
 
@@ -42,7 +42,7 @@ Modules can be declared as nested elements. Modules have a single attribute name
 </target>
 ```
 Will compile every .p, .w and .cls in src/mfg, src/sal and src/acc, i.e. identical to :
-```
+```xml
   <fileset dir="src">
     <include name="mfg/**/*.p" />
     <include name="mfg/**/*.w" />

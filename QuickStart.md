@@ -5,7 +5,7 @@
 Let's assume Ant and PCT are correctly installed (see [InstallDocumentation](InstallDocumentation)). We'll create a new Progress project in a directory called MyProject. As a good practice, we'll separate sources from build files : sources will be stored in `src/oe` directory, and build output in `target/oe` directory.
 
 We'll now create one or more procedures in the src/oe subdir. For example, in `MyProject/src/oe/test.p`:
-```
+```abl
 MESSAGE "This is a test file".
 ```
 

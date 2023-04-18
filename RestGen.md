@@ -41,7 +41,7 @@ The other option is to move your code to Web Handlers.
 |:-------------|:---------------|:---------------:|
 | projectDir ‡ |Project directory name (with .services directory)|None|
 | services ‡ |Colon separated list of Service names|None|
-| type ‡ |One of ```paar```, ```mobpaar```, ```restwar```, ```mobwar```, ```mobappwar```, ```onlymobapp```| |
+| type ‡ |One of `paar`, `mobpaar`, `restwar`, `mobwar`, `mobappwar`, `onlymobapp`| |
 | destFile ‡ | Destination file name | |
 | includeJars | Include JARs from `$DLC/rest/lib` | False |
 

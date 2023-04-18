@@ -13,7 +13,7 @@ Documentation templates are included in PCT. If you want to use your own templat
 ## Requirements
 
 This task only works under Windows environment, and is not compatible with OpenEdge 10. The task isn't declared in the same .properties file as the other tasks. You'll need to add this line to your build.xml :
-```
+```xml
   <taskdef resource="extras115.properties" />
 ```
 

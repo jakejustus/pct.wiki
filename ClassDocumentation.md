@@ -19,7 +19,7 @@ This task requires JAR files ast.jar and ast-dependencies.jar in your classpath.
 Drop the JAR files in `${ANT_HOME}/lib` or call Ant with `-lib /path/to/ast.jar -lib /path/to/ast-dependencies.jar`.
 
 Task isn't declared in the same .properties file as the other tasks. You'll need to add this line to your build.xml :
-```
+```xml
   <taskdef resource="extras115.properties" />
 ```
 PCT build #200 (or above) is required for extras115.properties
@@ -38,7 +38,7 @@ PCT build #200 (or above) is required for extras115.properties
 >Drop the JAR file in `${ANT_HOME}/lib` or call Ant with `-lib /path/to/oe_common_services.jar`. Please note that oe\_common\_services.jar from 11.4 is not supported yet.
 >
 >Task isn't declared in the same .properties file as the other tasks. You'll need to add this line to your build.xml :
-```
+```xml
   <taskdef resource="extras.properties" />
 ```
 _Important note : as of build #200, [parser.jar](https://github.com/Riverside-Software/pct/raw/master/lib/parser.jar) also has to be present in classpath (same way as oe\_common\_services.jar)_
