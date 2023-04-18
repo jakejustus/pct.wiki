@@ -25,7 +25,7 @@ None
 ```
 Will display :
 ```
-[PCTVersion] PCT Version : pct-221-master-6a069eab179c9bf5f2e5b40ee81b444641c394d1
+[PCTVersion] PCT Version : pct-226-main-e52f4a48
 ```
 
 ### Example 2
@@ -36,7 +36,7 @@ Will display :
 ```
 Will display :
 ```
-[echo] PCT version number is *** pct-221-master-6a069eab179c9bf5f2e5b40ee81b444641c394d1 ***
+[echo] PCT version number is *** pct-226-main-e52f4a48 ***
 ```
 
 ## Notes

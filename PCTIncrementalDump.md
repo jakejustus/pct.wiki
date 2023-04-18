@@ -1,6 +1,6 @@
 ## Description
 
-Creates a schema diff file between two databases. This is a wrapper around `prodict/dump_inc.p`.
+Create a schema diff file between two databases. This is a wrapper around `prodict/dump_inc.p`.
 
 ## XML namespace
 
