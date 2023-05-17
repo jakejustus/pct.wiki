@@ -1,10 +1,13 @@
 ## Description
 
+⚠️ **Deprecated. See notes below.** ⚠️
+
 Export OpenEdge Mobile or REST applications.
 
-⚠️ This task can't be used with OpenEdge 12.0 and above ; the following code should be used (tested with 12.2.2):
+ℹ️ This task shouldn't be used anymore. Use the tasks provided by Progress -- [Documentation](https://docs.progress.com/bundle/openedge-developer-studio-help/page/Package-an-ABL-WebApp-ANT-project.html) -- [Documentation](https://docs.progress.com/bundle/openedge-developer-studio-olh-117/page/Using-Apache-Ant-tasks.html)
+
 ```xml
-<!-- Additional tasks declaration ; version numbers may depend on OE version -->
+<!-- Just an example ; exact classpath depends on the version number -->
 <taskdef resource="com/progress/openedge/pdt/ant/ablwebapp/ablwebapps.properties">
   <classpath>
     <pathelement location="${DLC}/java/ant-ablwebapp.jar" />
