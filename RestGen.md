@@ -21,6 +21,7 @@ Export OpenEdge Mobile or REST applications.
     <pathelement location="${DLC}/java/ext/jettison-1.4.0.jar" />
     <pathelement location="${DLC}/java/ext/commons-logging-1.2.jar" />
     <pathelement location="${DLC}/java/ext/xmlschema-core-2.2.1.jar" />
+    <pathelement location="${DLC}/java/ext/xercesImpl-2.12.0.jar" />
   </classpath>
 </taskdef>
 <!-- RestGen.projectDir goes to PaarGeneration.srcdir -->
