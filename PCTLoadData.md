@@ -27,7 +27,7 @@ PCTLoadData inherits attributes from [[PCT]] and [[PCTRun]].
 
 ### Table
 
-Loads a specific table. If no Table nodes are used, then PCTLoadData tries to load every table in dictionary.
+Load a specific table. If no Table nodes are used, then PCTLoadData tries to load every table in dictionary.
 
 ## Data Dictionary Procedure
 
@@ -47,7 +47,7 @@ An example class doing a full backup of the table before loading data and restor
   <DBConnection dbName="test" singleUser="true" />
 </PCTLoadData>
 ```
-Connects in single-user mode to test.db and loads each file from data directory in it
+Connect in single-user mode to test.db and load each file from data directory in it
 
 ### Example 2
 ```xml
@@ -57,7 +57,7 @@ Connects in single-user mode to test.db and loads each file from data directory 
   <Table name="Table2" />
 </PCTLoadData>
 ```
-Connects in single-user mode to test.db and tries to load only Table1.d and Table2.d from data directory. If Table3 is present in dictionary, and Table3.d is present in data directory, then this file will be skipped.
+Connect in single-user mode to test.db and tries to load only Table1.d and Table2.d from data directory. If Table3 is present in dictionary, and Table3.d is present in data directory, then this file will be skipped.
 
 ### Example 3
 
