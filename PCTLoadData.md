@@ -37,7 +37,7 @@ Data load is executed using the Data Dictionary procedures, meaning that trigger
 
 Callback class has to implement `rssw.pct.ILoadDataCallback` ([link](https://raw.githubusercontent.com/Riverside-Software/pct/main/src/progress/rssw/pct/ILoadDataCallback.cls)) or extend `rssw.pct.AbstractLoadDataCallback` ([link](https://raw.githubusercontent.com/Riverside-Software/pct/main/src/progress/rssw/pct/AbstractLoadDataCallback.cls)), and have a no-argument constructor.
 
-An example class doing a full backup of the table before loading data and restoring data in case of failure is available [here](https://github.com/Riverside-Software/pct/blob/master/src/progress/rssw/pct/BackupDataCallback.cls)
+An example class doing a full backup of the table before loading data and restoring data in case of failure is available [here](https://github.com/Riverside-Software/pct/blob/master/src/progress/rssw/pct/BackupDataCallback.cls).
 
 ## Examples
 
