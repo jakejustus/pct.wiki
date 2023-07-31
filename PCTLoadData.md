@@ -35,7 +35,7 @@ Data load is executed using the Data Dictionary procedures, meaning that trigger
 
 ## Callback class
 
-Callback class has to implement `rssw.pct.ILoadDataCallback` or extend `rssw.pct.AbstractLoadDataCallback`, and have a no-arguments constructor.
+Callback class has to implement `rssw.pct.ILoadDataCallback` ([link](https://raw.githubusercontent.com/Riverside-Software/pct/main/src/progress/rssw/pct/ILoadDataCallback.cls)) or extend `rssw.pct.AbstractLoadDataCallback` ([link](https://raw.githubusercontent.com/Riverside-Software/pct/main/src/progress/rssw/pct/AbstractLoadDataCallback.cls)), and have a no-arguments constructor.
 The interface is :
 ```abl
   method public void beforeLoad(f as character).
