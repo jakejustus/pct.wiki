@@ -61,6 +61,7 @@ Those parameters are mapped to OpenEdge parameters, so they don't **directly** r
 |assemblies    |.Net assemblies directory (-assemblies parameter). Attribute is skipped if file can't be found|None|
 |quickRequest  |Quick request (-q parameter)|True|
 |clientMode    |Client mode: `rg` (ABL client), `rr` (runtime client), `rq` (query client), `rx` (encrypted compiler)|None|
+|clrnetcore    |Use .Net core (-clrnetcore parameter)|False|
 
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
