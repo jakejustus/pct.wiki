@@ -10,8 +10,8 @@ Run an ABLUnit tests sequence. For further information, refer to the progress do
 
 | **Attribute**| **Description**|**Default value**|
 |:-------------|:---------------|:---------------:|
-|destDir | Directory where to put result file. Don't use destDir under Linux, as a bug prevents results.xml from being generated | Base directory |
-|writeLog | Creates `ablunit.log` in temp directory in case of error | False |
+|destDir | Directory where to put result file| Base directory |
+|writeLog | Create `ablunit.log` in temp directory in case of error | False |
 |haltOnFailure | Stop the build process if a test fails (errors are considered failures as well) | False |
 
 † Only one of those attributes is mandatory
