@@ -36,6 +36,6 @@ ant -DDLC=/path/to/dlc targetName
 ### Example 3
 ```xml
 <property environment="env"/>
-<DlcHome value=${env.DLC}" />
+<DlcHome value="${env.DLC}" />
 ```
 Will use the content of the DLC environment variable in any subsequent PCT task.
