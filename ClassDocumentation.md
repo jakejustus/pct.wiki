@@ -2,7 +2,7 @@
 
 Generate XML documentation from OpenEdge classes. An example of generated documentation is available [here](http://riverside-software.fr/pct/OpenEdge.DataAdmin.Binding.DataAdminContext.xml) (full documentation for OpenEdge.DataAdmin package is available [here](http://riverside-software.fr/pct/class_documentation.zip)).
 
-Comments have to be written using a specific syntax to be parsed correctly; documentation is [here](StandardCommentBlock).
+Comments have to be written using a [specific syntax](StandardCommentBlock) to be parsed correctly.
 
 ## XML namespace
 
