@@ -1,5 +1,23 @@
 # Changelog
 
+## Version #229 (October 28th, 2024)
+  * Add `extension` attribute to `Profiler` (issue #527)
+  * `ABLDuck` task: fix class names in hierarchy (PR #538)
+  * Prevent requireReturnValues attribute from failing on 11.7
+  * Digitally signed version of PCT.jar now available. Use only if you need signed artifacts.
+
+## Version #228 (January 22nd, 2024)
+  * Built and tested with OE 11.7, 12.2 and 12.8
+  * Callback class error handling (#520)
+  * Better handling of empty procedure attribute in PCTRun (see https://github.com/Riverside-Software/pct/issues/517#issuecomment-1874488727)
+
+## Version #227 (December 6th, 2023)
+  * Support for OE 12.8
+  * New `clrnetcore` attribute in PCTRun
+  * Classes can be executed directly from PCTRun (issue #517)
+  * Dependencies upgrade (proparse, slf4j, antlr4, guava, ...)
+  * AssemblyCatalog now compatible with .Net Core
+
 ## Version #226 (March 27th, 2023)
   * Ignore iniFile attribute on Linux (#502)
   * Fix multithreaded PCTCompile error (#504)
