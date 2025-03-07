@@ -11,6 +11,7 @@
    * [[PCTWSComp]]
    * [[PCTCreateDatabase]]
    * [[Sports2000]]
+   * [[Sports2020]]
    * [[PCTDumpSchema]]
    * [[PCTDumpSequences]]
    * [[PCTLoadSchema]]
