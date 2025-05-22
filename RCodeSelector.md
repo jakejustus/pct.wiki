@@ -29,7 +29,6 @@ None
     </fileset>
   </copy>
 </target>
-</pre>
 ```
 Will copy all .r files from sourceDir1 to destDir, excluding any r-code whose MD5 is identical in sourceDir1 and sourceDir2
 
