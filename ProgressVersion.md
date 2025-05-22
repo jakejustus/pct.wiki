@@ -13,7 +13,7 @@ Store Progress version in property.
 |dlcHome ‡     |Progress installation directory|None|
 |majorVersion  |Major version (extracts "12" from 12.2.4)| |
 |minorVersion  |Minor version (extracts "2" from 12.2.4)| |
-|patchLevel    |Patch level (extracts "4" from 12.2.4)| |
+|revision      |Patch level (extracts "4" from 12.2.4)| |
 |fullVersion   |Extracts the full string from $DLC/version| |
 |shortVersion  |Extracts only the version from $DLC/version| |
 |rcodeVersion  |R-Code version  | |
