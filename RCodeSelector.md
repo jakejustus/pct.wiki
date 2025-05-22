@@ -1,7 +1,11 @@
 ## Description
 RCodeSelector is a selector in which files can be selected based on CRC or MD5 comparison in source and target directories. Files are removed of the fileset if and only if their CRC or MD5 are identical.
 
-### Parameters
+## XML namespace
+
+`<pct:rcodeselector />`
+
+## Parameters
 
 | **Attribute**| **Description**| **Default value**|
 |:-------------|:---------------|:---------------:|
