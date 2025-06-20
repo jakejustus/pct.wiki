@@ -13,6 +13,7 @@ Generate JSON documentation from OpenEdge classes. Comments have to be written u
 |destFile ‡    |JSON file output|No default value  |
 |buildDir ‡    |Directory where rcode will be read|No default value|
 |encoding      |Use specified encoding when reading source files|No default value|
+|style         |Comment style: Javadoc (`/**`), simple (`/*`), consultingwerk (`/*-`)| Javadoc |
 |indent        |JSON pretty-printing|False|
 
 † Only one of those attributes is mandatory
