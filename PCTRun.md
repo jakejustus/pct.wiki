@@ -62,6 +62,7 @@ Those parameters are mapped to OpenEdge parameters, so they don't **directly** r
 |quickRequest  |Quick request (-q parameter)|True|
 |clientMode    |Client mode: `rg` (ABL client), `rr` (runtime client), `rq` (query client), `rx` (encrypted compiler)|None|
 |clrnetcore    |Use .Net core (-clrnetcore parameter)|False|
+|caseSensitiveClasses |Enable or disable case-sensitive classes (-casesensitiveclasses parameter)|None|
 
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
