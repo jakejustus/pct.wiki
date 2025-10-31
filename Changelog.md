@@ -1,5 +1,13 @@
 # Changelog
 
+## Version #230
+  * Support for OE 13.0
+  * Sports2020 task
+  * SaveDir compiler attribute not passed if identical to source directory (#556)
+  * Fix displayFiles attribute (#546)
+  * Empty value for cpInternal, cpInternal, parameter, ... are now skipped (#554 and #557)
+  * Dependencies upgrade: CABL 2.30 and slf4j 1.7.36
+
 ## Version #229 (October 28th, 2024)
   * Add `extension` attribute to `Profiler` (issue #527)
   * `ABLDuck` task: fix class names in hierarchy (PR #538)
