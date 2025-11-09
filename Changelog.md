@@ -1,6 +1,6 @@
 # Changelog
 
-## Version #230
+## Version #230 (November 2nd, 2025)
   * Sports2020 task
   * SaveDir compiler attribute not passed if identical to source directory (#556)
   * Fix displayFiles attribute (#546)
