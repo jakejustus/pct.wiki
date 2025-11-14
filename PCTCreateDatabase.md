@@ -37,6 +37,9 @@ Create Progress database.
 |cdcArea       |CDC tables area name|None|
 |cdcIndexArea  |CDC indexes area name|None|
 |tablePartitioning|Enable table partitioning for this database. |False|
+|encryption|Enable TDE for this database.|False|
+|adminPassphrase|TDE administrator passphrase|None|
+|userPassphrase|TDE user passphrase|None|
 
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
