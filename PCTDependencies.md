@@ -1,8 +1,7 @@
 ## Description
 
-Download [OpenEdge dependencies](https://github.com/orgs/vscode-abl/discussions/432) from a VSCode project configuration file.
-
-This task downloads all dependencies in a `.dependencies` folder in the current directory by default, and creates a `path` object that can be referenced in any other task. Maven settings are read from `.m2/settings.xml` in the user home directory, but can be overridden with the `MAVEN_SETTINGS` environment variable. The local repository is stored by default in `.m2/repository`, but can be overridden with the `LOCAL_M2_REPO` environment variable.
+Download [OpenEdge dependencies](https://github.com/orgs/vscode-abl/discussions/432) from a VSCode project configuration file into a `.dependencies` folder in the current directory by default, and create a `path` object that can be referenced in any other task.
+Maven settings are read from `.m2/settings.xml` in the user home directory, but can be overridden with the `MAVEN_SETTINGS` environment variable. The local repository is stored by default in `.m2/repository`, but can be overridden with the `LOCAL_M2_REPO` environment variable.
 
 ## XML namespace
 
