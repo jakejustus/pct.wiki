@@ -20,10 +20,11 @@ Create OpenEdge procedure library (.pl)
 |cpCase        |Case table (-cpcase parameter)|None|
 |basedir       |The directory from which to store the files.|None|
 |includes      |Comma- or space-separated list of patterns of files that must be included. All files are included when omitted.|None|
-|includesFile  |The name of a file. Each line of this file is taken to be an include pattern.|None|
+|includesFile  |The name of a file. Each line of this file is an include pattern.|None|
 |excludes      |Comma- or space-separated list of patterns of files that must be excluded. No files (except default excludes) are excluded when omitted.|None|
-|excludesFile  |The name of a file. Each line of this file is taken to be an exclude pattern.|None|
-|defaultExcludes|Indicates whether default excludes should be used or not ("yes"/"no"). Default excludes are used when omitted.|True|
+|excludesFile  |The name of a file. Each line of this file is an exclude pattern.|None|
+|defaultExcludes|Use default excludes patterns|True|
+|useForwardSlashes|Use `/` path separator instead of `\` on Windows|false|
 
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
