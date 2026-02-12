@@ -1,4 +1,4 @@
 <img src="images/riverside_petit.png">
 
-© Riverside Software 2003-2025
+© Riverside Software 2003-2026
 
