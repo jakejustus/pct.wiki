@@ -22,30 +22,6 @@ Task isn't declared in the same .properties file as the other tasks. You'll need
 ```xml
   <taskdef resource="extras115.properties" />
 ```
-PCT build #200 (or above) is required for extras115.properties
-
-### Up to 11.3
-
-**This method is available for legacy purpose, and is not maintained anymore**
-
-> This task requires JAR file oe\_common\_services.jar in your classpath. This JAR file is located **inside** `%DLC%\oeide\Architect_repo\plugins\com.openedge.pdt.core_XXX.jar` (for 11.1, it may be a different path for previous versions). Remember that JAR files are in fact ZIP files, so use an appropriate tool to extract the content. You'll need an OpenEdge Architect licence to have those files installed.
-> Please note the following requirement :
->  * PCT 178 requires oe\_common\_services from 11.1
->  * PCT 179+ requires oe\_common\_services from 11.2 or 11.3
->  * PCT 188+ requires oe\_common\_services from 11.3.2 (not tested with previous versions)
->  * No support for ClassDocumentation in PCT below 178
->
->Drop the JAR file in `${ANT_HOME}/lib` or call Ant with `-lib /path/to/oe_common_services.jar`. Please note that oe\_common\_services.jar from 11.4 is not supported yet.
->
->Task isn't declared in the same .properties file as the other tasks. You'll need to add this line to your build.xml :
-```xml
-  <taskdef resource="extras.properties" />
-```
-_Important note : as of build #200, [parser.jar](https://github.com/Riverside-Software/pct/raw/master/lib/parser.jar) also has to be present in classpath (same way as oe\_common\_services.jar)_
-
-### Using 11.4
-
-Version not supported
 
 ## Preprocessing
 
