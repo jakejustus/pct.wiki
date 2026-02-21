@@ -37,6 +37,8 @@ If you're working with PCT, it's because your product is written in OpenEdge. Op
 $DLC/jre/bin/java -jar groovy-pct.jar update-script.groovy
 ```
 
+Groovy-pct can be downloaded from [GitHub](https://github.com/Riverside-Software/groovy-pct/releases) or [Maven Central](https://repo1.maven.org/maven2/eu/rssw/pct/groovy-pct/).
+
 ## What can I use it for?
 
 * Rolling out new release
