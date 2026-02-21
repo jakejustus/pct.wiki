@@ -1,5 +1,9 @@
 # Changelog
 
+## Version #231 (January 20th, 2026)
+  * Fix caseSensitiveClasses bug on OE13
+  * Dependencies support: new [PCTDependencies](https://github.com/Riverside-Software/pct/wiki/PCTDependencies) task (see discussion [here](https://github.com/orgs/vscode-abl/discussions/432))
+
 ## Version #230 (November 2nd, 2025)
   * Sports2020 task
   * SaveDir compiler attribute not passed if identical to source directory (#556)
