@@ -28,13 +28,9 @@
    * [[ProgressVersion]]
    * [[PCTVersion]]
    * [[ClassDocumentation]]
-   * [[HtmlDocumentation]]
-   * [[XMLDocumentation]]
    * [[JsonDocumentation]]
-   * [[ABLDuck]]
    * [[ABLUnit]]
    * [[RestGen]]
-   * [[AssemblyCatalog]]
  * **Types**
    * [[DBConnection]]
    * [[DBConnectionSet]]

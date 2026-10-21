@@ -1,5 +1,9 @@
 # Changelog
 
+## Version #233 (not yet released)
+  * **Breaking change**: `ABLDuck`, `HTMLDocumentation`, `XMLDocumentation` and `AssemblyCatalog` tasks have been removed from PCT
+  * `clrnetcore` attribute in PCTRun only passes the `-clrnetcore` parameter to the session, as PCT doesn't ship .Net core procedures anymore
+
 ## Version #231 (January 20th, 2026)
   * Fix caseSensitiveClasses bug on OE13
   * Dependencies support: new [PCTDependencies](https://github.com/Riverside-Software/pct/wiki/PCTDependencies) task (see discussion [here](https://github.com/orgs/vscode-abl/discussions/432))

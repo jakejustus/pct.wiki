@@ -54,20 +54,12 @@
     link: /PCTVersion/
   - name: ClassDocumentation
     link: /ClassDocumentation/
-  - name: HtmlDocumentation
-    link: /HtmlDocumentation/
-  - name: XmlDocumentation
-    link: /XmlDocumentation/
   - name: JsonDocumentation
     link: /JsonDocumentation/
-  - name: ABLDuck
-    link: /ABLDuck/
   - name: ABLUnit
     link: /ABLUnit/
   - name: RestGen
     link: /RestGen/
-  - name: AssemblyCatalog
-    link: /AssemblyCatalog/
 - name: Types
   dropdown:
   - name: DBConnection
