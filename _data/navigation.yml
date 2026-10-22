@@ -60,6 +60,8 @@
     link: /ABLUnit/
   - name: RestGen
     link: /RestGen/
+  - name: AssemblyCatalog
+    link: /AssemblyCatalog/
 - name: Types
   dropdown:
   - name: DBConnection

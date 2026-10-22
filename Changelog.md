@@ -1,7 +1,8 @@
 # Changelog
 
 ## Version #233 (not yet released)
-  * **Breaking change**: `ABLDuck`, `HTMLDocumentation`, `XMLDocumentation` and `AssemblyCatalog` tasks have been removed from PCT
+  * **Breaking change**: `ABLDuck`, `HTMLDocumentation` and `XMLDocumentation` tasks have been removed from PCT
+  * **Breaking change**: [AssemblyCatalog](https://github.com/Riverside-Software/pct/wiki/AssemblyCatalog) now uses [PCTTools](https://github.com/clement-brodu/PCTTools) (bundled in PCT), output file format has changed. New `pctTools` attribute
   * `clrnetcore` attribute in PCTRun only passes the `-clrnetcore` parameter to the session, as PCT doesn't ship .Net core procedures anymore
 
 ## Version #231 (January 20th, 2026)

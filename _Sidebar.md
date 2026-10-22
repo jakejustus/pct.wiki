@@ -31,6 +31,7 @@
    * [[JsonDocumentation]]
    * [[ABLUnit]]
    * [[RestGen]]
+   * [[AssemblyCatalog]]
  * **Types**
    * [[DBConnection]]
    * [[DBConnectionSet]]
