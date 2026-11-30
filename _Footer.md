@@ -1,4 +1,4 @@
 <img src="images/riverside_petit.png">
 
-© Riverside Software 2003-2026
+© Progress Software Corporation 2003-2026
 
