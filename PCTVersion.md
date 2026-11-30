@@ -41,4 +41,4 @@ Will display :
 
 ## Notes
 
-[This ticket](https://github.com/Riverside-Software/pct/issues/499) explains how to check the PCT version number from an Ant script.
+[This ticket](https://github.com/Progress/pct/issues/499) explains how to check the PCT version number from an Ant script.

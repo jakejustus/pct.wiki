@@ -29,7 +29,7 @@ Adds a resource collection to be loaded in database
 
 ## Callback class
 
-Callback class has to implement [`rssw.pct.ILoadCallback`](https://github.com/Riverside-Software/pct/blob/master/src/progress/rssw/pct/ILoadCallback.cls) or extend [`rssw.pct.AbstractLoadCallback`](https://github.com/Riverside-Software/pct/blob/master/src/progress/rssw/pct/AbstractLoadCallback.cls), and have a no-arguments constructor.
+Callback class has to implement [`rssw.pct.ILoadCallback`](https://github.com/Progress/pct/blob/master/src/progress/rssw/pct/ILoadCallback.cls) or extend [`rssw.pct.AbstractLoadCallback`](https://github.com/Progress/pct/blob/master/src/progress/rssw/pct/AbstractLoadCallback.cls), and have a no-arguments constructor.
 
 ## Analyzer class
 

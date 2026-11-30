@@ -2,7 +2,7 @@
 
 Dump sequences from a database to a directory.
 
-There is no dedicated task to load sequences, but you can use PCTRun for that An example is available [here](https://github.com/Riverside-Software/pct/issues/402).
+There is no dedicated task to load sequences, but you can use PCTRun for that An example is available [here](https://github.com/Progress/pct/issues/402).
 
 ## XML namespace
 

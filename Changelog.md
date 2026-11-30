@@ -2,12 +2,12 @@
 
 ## Version #233 (not yet released)
   * **Breaking change**: `ABLDuck`, `HTMLDocumentation` and `XMLDocumentation` tasks have been removed from PCT
-  * **Breaking change**: [AssemblyCatalog](https://github.com/Riverside-Software/pct/wiki/AssemblyCatalog) now uses [PCTTools](https://github.com/clement-brodu/PCTTools) (bundled in PCT), output file format has changed. New `pctTools` attribute
+  * **Breaking change**: [AssemblyCatalog](https://github.com/Progress/pct/wiki/AssemblyCatalog) now uses [PCTTools](https://github.com/clement-brodu/PCTTools) (bundled in PCT), output file format has changed. New `pctTools` attribute
   * `clrnetcore` attribute in PCTRun only passes the `-clrnetcore` parameter to the session, as PCT doesn't ship .Net core procedures anymore
 
 ## Version #231 (January 20th, 2026)
   * Fix caseSensitiveClasses bug on OE13
-  * Dependencies support: new [PCTDependencies](https://github.com/Riverside-Software/pct/wiki/PCTDependencies) task (see discussion [here](https://github.com/orgs/vscode-abl/discussions/432))
+  * Dependencies support: new [PCTDependencies](https://github.com/Progress/pct/wiki/PCTDependencies) task (see discussion [here](https://github.com/orgs/vscode-abl/discussions/432))
 
 ## Version #230 (November 2nd, 2025)
   * Sports2020 task
@@ -26,7 +26,7 @@
 ## Version #228 (January 22nd, 2024)
   * Built and tested with OE 11.7, 12.2 and 12.8
   * Callback class error handling (#520)
-  * Better handling of empty procedure attribute in PCTRun (see https://github.com/Riverside-Software/pct/issues/517#issuecomment-1874488727)
+  * Better handling of empty procedure attribute in PCTRun (see https://github.com/Progress/pct/issues/517#issuecomment-1874488727)
 
 ## Version #227 (December 6th, 2023)
   * Support for OE 12.8
@@ -116,7 +116,7 @@ Internal changes
   * ABLUnit task: warning message if test directories not in propath
   * Fix NullPointerException in ABLDuck (#367)
   * IndexRebuild task
-  * New RCodeMapper type, see [example](https://github.com/Riverside-Software/pct/wiki/PCTCompile#example-4)
+  * New RCodeMapper type, see [example](https://github.com/Progress/pct/wiki/PCTCompile#example-4)
   * OpenEdge 12 unit tests with OpenJDK 8 ant Ant 1.10
 
 ## Version #211 (March 20th, 2019)
